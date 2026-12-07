@@ -1,0 +1,180 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://example.org/manifests/vasyapupkin-collection.json",
+  "@type": "sc:Manifest",
+  "label": "Коллекция из 6 документов vasyapupkin-jpg",
+  "description": "Манифест для репозитория https://github.com/vasyapupkin-jpg/-4",
+  "metadata": [
+    {
+      "label": "Автор",
+      "value": "vasyapupkin-jpg"
+    },
+    {
+      "label": "Дата создания",
+      "value": "2026-12-07"
+    }
+  ],
+  "sequences": [
+    {
+      "@type": "sc:Sequence",
+      "canvases": [
+        {
+          "@id": "https://example.org/manifests/canvas/1",
+          "@type": "sc:Canvas",
+          "label": "Документ 1",
+          "width": 1200,
+          "height": 1600,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://YOUR_IIIF_SERVER/iiif/doc1/full/max/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1200,
+                "height": 1600,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://YOUR_IIIF_SERVER/iiif/doc1",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://example.org/manifests/canvas/1"
+            }
+          ]
+        },
+        {
+          "@id": "https://example.org/manifests/canvas/2",
+          "@type": "sc:Canvas",
+          "label": "Документ 2",
+          "width": 1200,
+          "height": 1600,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://YOUR_IIIF_SERVER/iiif/doc2/full/max/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1200,
+                "height": 1600,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://YOUR_IIIF_SERVER/iiif/doc2",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://example.org/manifests/canvas/2"
+            }
+          ]
+        },
+        {
+          "@id": "https://example.org/manifests/canvas/3",
+          "@type": "sc:Canvas",
+          "label": "Документ 3",
+          "width": 1200,
+          "height": 1600,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://YOUR_IIIF_SERVER/iiif/doc3/full/max/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1200,
+                "height": 1600,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://YOUR_IIIF_SERVER/iiif/doc3",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://example.org/manifests/canvas/3"
+            }
+          ]
+        },
+        {
+          "@id": "https://example.org/manifests/canvas/4",
+          "@type": "sc:Canvas",
+          "label": "Документ 4",
+          "width": 1200,
+          "height": 1600,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://YOUR_IIIF_SERVER/iiif/doc4/full/max/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1200,
+                "height": 1600,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://YOUR_IIIF_SERVER/iiif/doc4",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://example.org/manifests/canvas/4"
+            }
+          ]
+        },
+        {
+          "@id": "https://example.org/manifests/canvas/5",
+          "@type": "sc:Canvas",
+          "label": "Документ 5",
+          "width": 1200,
+          "height": 1600,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://YOUR_IIIF_SERVER/iiif/doc5/full/max/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1200,
+                "height": 1600,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://YOUR_IIIF_SERVER/iiif/doc5",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://example.org/manifests/canvas/5"
+            }
+          ]
+        },
+        {
+          "@id": "https://example.org/manifests/canvas/6",
+          "@type": "sc:Canvas",
+          "label": "Документ 6",
+          "width": 1200,
+          "height": 1600,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://YOUR_IIIF_SERVER/iiif/doc6/full/max/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 1200,
+                "height": 1600,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://YOUR_IIIF_SERVER/iiif/doc6",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://example.org/manifests/canvas/6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
